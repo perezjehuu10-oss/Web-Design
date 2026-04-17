@@ -1,0 +1,63 @@
+ul {
+   list-style: none; 
+   margin: 0;
+   padding: 0;
+   background-color: rgb(77, 139, 157);
+   display: flex;
+   justify-content: space-around;
+}
+
+ul li a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgb(144, 105, 105);
+}
+
+
+.text1 {
+    font-size: 100px;
+
+}
+
+.text2 {
+    font-size: 100px;
+}
+
+
+.text3 {
+    font-size: 100px;
+}
+
+.text4 {
+    font-size: 30px;
+}
+
+
+
+body {
+  background-color: lightblue;
+}
+
+img {
+  border-radius: 8px;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+h1 {
+  text-align: center;
+}
+
+iframe {
+  height: 700px;
+}
+
